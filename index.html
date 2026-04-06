@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caesar Cipher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Caesar Cipher</h1>
+        <p class="subtitle">Encrypt and decrypt messages with a shift key</p>
+        
+        <div class="input-section">
+            <label for="inputText">Enter Text:</label>
+            <textarea id="inputText" placeholder="Meet at Dawn" rows="4"></textarea>
+            
+            <div class="button-group">
+                <button onclick="encrypt()" class="btn btn-encrypt">Encrypt</button>
+                <button onclick="decrypt()" class="btn btn-decrypt">Decrypt</button>
+                <button onclick="clearAll()" class="btn btn-clear">Clear</button>
+            </div>
+        </div>
+        
+        <div class="output-section">
+            <label for="outputText">Result:</label>
+            <textarea id="outputText" readonly rows="4"></textarea>
+        </div>
+        
+        <!-- <div class="info">
+            <p><strong>How it works:</strong> Each letter is shifted by 3 positions. Spaces and punctuation remain unchanged.</p>
+            <p><strong>Example:</strong> "Meet at Dawn" → "Phhw dw Gdzq"</p>
+        </div> -->
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
